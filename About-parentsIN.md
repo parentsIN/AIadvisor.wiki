@@ -2,7 +2,8 @@ Welcome to parentsIN!
 
 parentsIN is on a mission to help billions of parents live career and family integration better.
 
- We are an early-stage bootstrapped B2B2C SaaS startup based in São Paulo, Brazil with a 100% remote team that are passionate about improving parents well-being and are actively building on our parentsIN AI Assistant MVP.
+ We are an early-stage bootstrapped B2B2C SaaS startup based in São Paulo, Brazil with a 100% remote team that are passionate about improving parents well-being.
+
 Who is parentsIN:
 
 Since 2019, we are the leading destination for parents looking for insights to live career and family together, better.
